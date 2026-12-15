@@ -1,6 +1,6 @@
 {
   "name": "@formizeflow/mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "FormFlow MCP server for Claude Code, Claude Desktop and Cursor: build, publish and analyze forms and A/B tests from your agent.",
   "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/formizeflow/formflow-mcp.git" },
